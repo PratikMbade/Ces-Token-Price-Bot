@@ -1,2 +1,8 @@
+# Environment variables
 .env
+
+# Build output
 dist/
+
+# Node dependencies
+node_modules/
